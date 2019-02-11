@@ -71,7 +71,7 @@ bool flag_control_prerotator_enabled
 bool flag_control_roverroof_enabled
 ```
 
-V souboru [Commander.cpp#L3172](https://github.com/ThunderFly-aerospace/PX4Firmware/blob/autogyro/src/modules/commander/Commander.cpp#L3172) lze vyčíst, jaké režimy jsou při kterém módu zapnuté:
+V souboru [Commander.cpp#L3226](https://github.com/ThunderFly-aerospace/PX4Firmware/blob/autogyro/src/modules/commander/Commander.cpp#L3226) lze vyčíst, jaké režimy jsou při kterém módu zapnuté:
 
 ```
 Název rezimu                                    MANUALNI             STABILIZOVANY
@@ -135,4 +135,4 @@ _bodyrate_setpoint = cosf(roll) * _rate_setpoint + cosf(pitch) * sinf(roll) * ya
 _bodyrate_setpoint = roll_rate_setpoint - sinf(pitch)*yaw_rate_setpoint;
 ```
 
-Ve všech případech se ále počítá ```ECL_RollController::control_bodyrate``` což je dobře popsáno na [obrázku](https://dev.px4.io/assets/diagrams/px4_fw_attitude_controller_diagram.png)
+Ve všech případech se ale počítá ```ECL_RollController::control_bodyrate``` což je dobře popsáno na [obrázku](https://dev.px4.io/assets/diagrams/px4_fw_attitude_controller_diagram.png)

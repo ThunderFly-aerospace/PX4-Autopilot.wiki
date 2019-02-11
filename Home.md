@@ -65,6 +65,12 @@ bool flag_control_climb_rate_enabled		# true if climb rate is controlled
 bool flag_control_termination_enabled		# true if flighttermination is enabled
 bool flag_control_fixed_hdg_enabled			# true if using a fixed heading for user control
 ```
+Pro potřeby řízení vírníku přidány další 2 flagy
+```
+bool flag_control_prerotator_enabled
+bool flag_control_roverroof_enabled
+```
+
 V souboru [Commander.cpp#L3172](https://github.com/ThunderFly-aerospace/PX4Firmware/blob/autogyro/src/modules/commander/Commander.cpp#L3172) lze vyčíst, jaké režimy jsou při kterém módu zapnuté:
 
 ```
